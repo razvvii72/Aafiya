@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#3a172c">
+<title>A New Year Surprise for Aafiya ✨</title>
+<style>
+:root{--wine:#42182f;--rose:#c87591;--pink:#f6dce6;--lav:#dcd4f4;--gold:#e8c887;--cream:#fff8f0;--ink:#542b40}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 15% 10%,#fbe8ef,transparent 35%),radial-gradient(circle at 90% 35%,#ddd5f5,transparent 35%),linear-gradient(145deg,#f9e2eb,#e8def5 55%,#f9e9df);min-height:100vh;overflow-x:hidden}
+button,input{font:inherit}button{cursor:pointer}.sparkles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.sparkles i{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff8ce;box-shadow:0 0 12px 3px #f5d995;animation:twinkle 3s infinite ease-in-out;opacity:.7}@keyframes twinkle{50%{opacity:.15;transform:scale(.5)}}
+main{position:relative;z-index:1}.page{display:none;min-height:100vh;padding:26px 16px 100px;align-items:center;justify-content:center}.page.active{display:flex;animation:fade .7s ease}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.wrap{width:min(100%,680px);margin:auto}.glass{background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(255,255,255,.42));border:1px solid rgba(255,255,255,.8);box-shadow:0 20px 60px #7c476522,inset 0 1px 0 #fff;border-radius:28px;padding:clamp(22px,5vw,42px);backdrop-filter:blur(16px)}.eyebrow{letter-spacing:.22em;font:600 11px Arial,sans-serif;color:#a16a7e;text-align:center}.hero{text-align:center}.lock{font-size:58px;filter:drop-shadow(0 0 14px #e9c778)}h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.08;text-align:center;color:#71344f;margin:14px 0}h2{font-size:clamp(1.65rem,6vw,2.5rem);text-align:center;color:#71344f;margin:0 0 18px}p{font-size:1.06rem;line-height:1.8;white-space:pre-line}.sub{text-align:center;font:600 11px Arial,sans-serif;letter-spacing:.18em;color:#936477}.gold{color:#ad7b30}.btn{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,#b77a8e,#7e405b);color:white;box-shadow:0 8px 22px #84445a40;letter-spacing:.08em;font:600 12px Arial,sans-serif;margin:10px 4px}.btn.secondary{background:linear-gradient(120deg,#e7c987,#b88746);color:#492b34}.btn:active{transform:scale(.97)}.code{display:flex;gap:7px;justify-content:center;margin:25px 0}.code input{width:clamp(38px,11vw,52px);height:58px;text-align:center;border:1px solid #d9b4c5;border-radius:14px;background:#fff9;outline:none;font-size:24px;color:#743b55}.hint{text-align:center;font:12px Arial,sans-serif;color:#9c6d7d}.letter{background:linear-gradient(135deg,#fffdf7,#fff3f0);border:1px solid #e9d1b1;border-radius:8px;padding:clamp(20px,5vw,38px);box-shadow:0 15px 35px #69364a20;position:relative}.letter:before{content:"";position:absolute;inset:8px;border:1px solid #e7cda8;pointer-events:none}.letter p{position:relative;z-index:1;font-size:clamp(1rem,3.8vw,1.12rem)}.letter .sign{font-style:italic;color:#9b536c;text-align:right}.memory{margin:20px auto 4px;border:1px dashed #bd8ba0;border-radius:18px;padding:14px;text-align:center;background:#fff8;max-width:440px;font:12px Arial,sans-serif;color:#966579}.memory img{display:none;width:100%;max-height:300px;object-fit:cover;border-radius:12px;margin-top:10px}.memory input{max-width:100%;margin-top:8px}.date{font-size:clamp(2.4rem,10vw,4rem);text-align:center;color:#ae8040;text-shadow:0 2px 0 white}.gift{font-size:120px;text-align:center;filter:drop-shadow(0 14px 12px #6b344333);animation:bob 2.5s infinite ease-in-out}@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}.teddy{font-size:105px;text-align:center}.scratch{margin:24px auto;width:min(100%,380px);height:190px;border-radius:22px;background:linear-gradient(130deg,#c9c9c9,#fff0bd,#aaa,#f4d98e);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 12px 28px #70485a30}.scratch strong{font-size:clamp(1.2rem,5vw,1.7rem);color:#7e3555;text-align:center;padding:15px}.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.bottle{font-size:120px;text-align:center;animation:bob 3s infinite}.final{background:radial-gradient(circle at top,#7b3b57,#321526 70%);color:#fff1f4}.final h1,.final h2{color:#ffe5ed}.final p{color:#fff0f3}.final .glass{background:#fff1;border-color:#ffffff55}.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:.1}}.music{position:fixed;right:12px;bottom:14px;z-index:10;border:1px solid #fff;background:#fff9;color:#783e58;border-radius:99px;padding:11px 15px;box-shadow:0 5px 20px #4b243522;font:12px Arial,sans-serif}.nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px}.small{font:12px Arial,sans-serif;color:#987083;text-align:center}.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="sparkles" id="sparkles"></div>
+<main>
+<section class="page active" id="p1"><div class="wrap glass hero"><div class="lock">🔐</div><div class="eyebrow">A LITTLE MAGIC, MADE JUST FOR YOU</div><h1>A Little New Year Surprise For My Aafu ❤️</h1><div class="sub">ENTER THE SECRET CODE TO BEGIN</div><div class="code" aria-label="Six digit secret code"><input inputmode="numeric" maxlength="1" aria-label="Digit 1"><input inputmode="numeric" maxlength="1" aria-label="Digit 2"><input inputmode="numeric" maxlength="1" aria-label="Digit 3"><input inputmode="numeric" maxlength="1" aria-label="Digit 4"><input inputmode="numeric" maxlength="1" aria-label="Digit 5"><input inputmode="numeric" maxlength="1" aria-label="Digit 6"></div><button class="btn" onclick="unlock()">UNLOCK YOUR SURPRISE</button><div class="hint" id="codeHint">A little surprise is waiting for you ✨</div></div></section>
+<section class="page" id="p2"><div class="wrap glass hero"><div class="eyebrow">A BRAND-NEW CHAPTER</div><h1>Happy New Year, My Beautiful Princess!</h1><p class="sub">A new year, a new chapter, and another beautiful journey with you, Aafiya.</p><div style="font-size:64px;margin:18px">✨ 🎆 ✨</div><div class="memory">OUR FAVOURITE PICTURE<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Our uploaded memory"></div><p>May this year bring you smiles, beautiful surprises and memories worth keeping.</p><button class="btn" onclick="go(3)">OPEN YOUR LITTLE SURPRISE</button></div></section>
+<section class="page" id="p3"><div class="wrap"><div class="letter"><div class="eyebrow">LETTER ONE</div><h2>I Want To Enter This Year With You ❤️</h2><p>My Dearest Aafiya, My Meri Jaan,
+
+First of all, I want to tell you something.
+
+I WANT TO ENTER THIS NEW YEAR WITH YOU.
+
+Not just this year, meri jaan, but I wish to celebrate countless more New Years with you.
+
+I love you. I love you. I love you. I love you. I LOVE YOU SO MUCH!
+
+Sometimes I genuinely don't understand how I got you. You were my biggest crush this year, and now you're actually my girlfriend. Like, seriously, how lucky can I be?
+
+I still can't believe that the person I used to admire so much is now such a special part of my life.
+
+Aafu, you mean so much to me. More than I can explain through these little words.
+
+I want to enter this year holding on to all the beautiful memories we've made and looking forward to all the beautiful moments waiting for us.
+
+I don't want just another year. I want another year WITH YOU.
+
+I LOVE YOU SO MUCH, MERI JAAN! ❤️</p><div class="memory">ADD A SPECIAL MEMORY<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Uploaded memory"></div></div><div class="nav"><button class="btn" onclick="go(2)">BACK</button><button class="btn secondary" onclick="go(4)">NEXT LETTER →</button></div></div></section>
+<section class="page" id="p4"><div class="wrap"><div class="letter"><div class="eyebrow">LETTER TWO</div><h2>Things I Never Say Enough, Aafu...</h2><p>My Aafu,
+
+There's something I really want to say from the bottom of my heart.
+
+I know there have been moments when I've hurt you. I know sometimes I haven't been able to meet your expectations, and maybe I've made mistakes that made you feel bad.
+
+And for all of that, I'm genuinely, genuinely sorry.
+
+I'm VERY, VERY, VERY SORRY, MERI JAAN.
+
+I apologise for the moments when my words or actions hurt you. I never want to make you feel unimportant or unappreciated.
+
+I know we cannot simply erase the past, but with the beginning of this New Year, I want us to learn from our mistakes, forgive each other and give ourselves a fresh start.
+
+Please don't let our old misunderstandings stop us from making new memories.
+
+Let's leave the unnecessary arguments behind, understand each other better and become better for each other.
+
+I promise I'll try to improve where I've made mistakes, and I hope we both keep choosing understanding over misunderstandings.
+
+I LOVE YOU SO MUCH, AAFIYA.
+
+And once again, I'M SORRY, MERI JAAN. ❤️</p><div class="memory">A HAPPY MEMORY<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Uploaded memory"></div></div><div class="nav"><button class="btn" onclick="go(3)">← BACK</button><button class="btn secondary" onclick="go(5)">NEXT LETTER →</button></div></div></section>
+<section class="page" id="p5"><div class="wrap"><div class="letter"><div class="eyebrow">A DATE TO REMEMBER</div><div class="date">♡ 07 AUGUST ♡</div><h2>A Date I'll Never Forget</h2><p>My Favourite Person,
+
+Do you remember August 7th?
+
+Because I DO, and I don't think I'll ever forget that date.
+
+7th August was the day we started dating. And look at us now! What a journey it has been.
+
+From having the biggest crush on you to actually having you as my girlfriend, it's still unbelievable to me.
+
+We've had our ups and downs. We've experienced misunderstandings, difficult moments, arguments and situations where understanding each other wasn't easy.
+
+But we've also found ways to talk, cope with things, clear misunderstandings and continue building our bond.
+
+And that's something I'll always value.
+
+Aafu, I genuinely hope our journey keeps getting more beautiful.
+
+I dream of a future where we grow together, achieve our dreams, support each other and celebrate all the little and big moments of life.
+
+And yes, somewhere in that beautiful future, I dream of seeing you as my wife.
+
+I know the future takes patience, understanding and effort from both people, but I really hope we get to build that future together.
+
+August 7th will always have a special place in my heart.
+
+I LOVE YOU, MY AAFIYA. ❤️</p><div class="memory">OUR AUGUST 7TH MEMORY<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Uploaded anniversary memory"></div></div><div class="nav"><button class="btn" onclick="go(4)">← BACK</button><button class="btn secondary" onclick="go(6)">NEXT LETTER →</button></div></div></section>
+<section class="page" id="p6"><div class="wrap"><div class="letter"><div class="eyebrow">LETTER FOUR</div><h2>What I Want From Us This Year ❤️</h2><p>My Meri Jaan, My Princess,
+
+There's one last thing I want to tell you.
+
+I want us to become more expressive with each other.
+
+I want you to share everything with me, your happiness, your sadness, your worries, your excitement and even the smallest things happening in your day.
+
+Please don't feel like you have to hide your feelings from me. I want us to have the kind of bond where we can talk openly and understand each other without hesitation.
+
+I want you to be positive, communicate with me and let me know what you're feeling.
+
+And Aafu, I also have a few little wishes.
+
+Please remember the promises we've made to each other. I look forward to seeing those promises become beautiful memories.
+
+Please make efforts for me too. I notice the little things, and I want to feel appreciated and loved as well.
+
+You know, I'm also a person with feelings. I also want to be loved, pampered, appreciated and surprised sometimes.
+
+Sometimes I want you to do something special for me without me having to ask.
+
+Sometimes I just want to hear you express how much I mean to you.
+
+I promise I'll try to listen to you, understand you and respect your feelings, even when we disagree. And I hope we can both give each other that same understanding.
+
+I don't expect perfection from you, meri jaan. I just want honesty, communication, loyalty, affection and genuine efforts from both of us.
+
+I hope we never give up on understanding each other during difficult moments.
+
+I want us to keep choosing kindness, respect and love.
+
+And finally, Aafu...
+
+THANK YOU FOR BEING YOU.
+
+Thank you for coming into my life.
+
+Thank you for being my biggest crush, my girlfriend and my favourite person.
+
+I hope this New Year brings us countless smiles, beautiful memories and a stronger bond.
+
+I LOVE YOU SO MUCH, SO MUCH, SO MUCH.
+
+I honestly cannot express it all in words.
+
+HAPPY NEW YEAR, MY AAFIYA.
+
+YOURS ALWAYS, WITH ALL MY LOVE. ❤️</p><div class="memory">ONE MORE PHOTO FOR THIS LETTER<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Uploaded memory"></div></div><div class="nav"><button class="btn" onclick="go(5)">← BACK</button><button class="btn secondary" onclick="go(12)">ONE MORE LETTER →</button></div></div></section>
+
+<section class="page" id="p12"><div class="wrap"><div class="letter"><div class="eyebrow">A LITTLE MEMORY FROM US</div><h2>The Moments I Want To Relive ❤️</h2><p>My Aafu, My Favourite Person,
+
+There are some memories that keep replaying in my mind, and our little meetups at the backstage of the school are definitely among them.
+
+I still remember those moments of finding time to meet, being close to you, lifting you up, hugging you and sharing those little moments that felt like our own tiny world.
+
+Maybe they seemed like ordinary moments at the time, but they mean so much to me now. I remember the smiles, the excitement, the way time seemed to pass too quickly, and how happy I felt just being with you.
+
+Aafu, I wish I could relive those moments again. Not just once, but make many more memories like them with you.
+
+I want to meet you, spend time with you, laugh with you, talk about everything and create new memories that we'll look back on one day with the biggest smiles.
+
+I don't want our best memories to stay only in the past. I want us to keep making beautiful new ones — little meetups, long conversations, silly laughs, warm hugs and moments that are special simply because we're together.
+
+I know we can't turn back time, but we can look forward to all the moments still waiting for us.
+
+So here's my little wish for this New Year: more time together, more chances to meet, more memories to treasure, and more reasons to smile.
+
+I MISS THOSE MOMENTS, MERI JAAN, AND I CAN'T WAIT TO CREATE MANY MORE WITH YOU.
+
+I LOVE YOU, AAFIYA. ❤️</p><div class="memory">ADD A PHOTO FROM A SPECIAL MEMORY<input type="file" accept="image/*" onchange="showPhoto(this)"><img alt="Uploaded memory"></div></div><div class="nav"><button class="btn" onclick="go(6)">← BACK</button><button class="btn secondary" onclick="go(7)">LET'S CONTINUE →</button></div></div></section>
+<section class="page" id="p7"><div class="wrap glass hero"><div class="eyebrow">A LITTLE PRESENT</div><h2>I Have One More Little Surprise For You...</h2><p class="sub">Come on, princess, tap your gift!</p><div class="gift" id="gift" onclick="openGift()">🎁</div><p id="giftText">A little magic is waiting inside ✨</p><button class="btn" onclick="openGift()">OPEN MY GIFT</button><div class="nav"><button class="btn" onclick="go(6)">← BACK</button><button class="btn secondary" onclick="go(8)">CONTINUE →</button></div></div></section>
+<section class="page" id="p8"><div class="wrap glass hero"><div class="eyebrow">A CUTE LITTLE SURPRISE</div><h2>A Tiny Bestie For My Princess</h2><p class="sub">Because someone as special as you deserves the cutest surprises!</p><div class="teddy">🧸</div><div style="font-size:30px">🎀 💌 ✨</div><p>FOR MY AAFIYA ❤️</p><p>Sending you a little bundle of cuteness and a whole lot of New Year happiness.</p><div class="nav"><button class="btn" onclick="go(7)">← BACK</button><button class="btn secondary" onclick="go(9)">NEXT SURPRISE →</button></div></div></section>
+<section class="page" id="p9"><div class="wrap glass hero"><div class="eyebrow">A LITTLE SECRET</div><h2>Okay, Aafu... One Last Secret!</h2><p class="sub">Scratch the card to reveal your special message.</p><div class="scratch" id="scratch"><strong>HAPPY NEW YEAR, MY AAFIYA! ❤️<br><small>May your smile never fade and your happiness never end.</small></strong><canvas id="scratchCanvas"></canvas></div><p class="small">Use your finger or mouse to scratch the golden layer.</p><div class="nav"><button class="btn" onclick="go(8)">← BACK</button><button class="btn secondary" onclick="go(10)">NEXT →</button></div></div></section>
+<section class="page" id="p10"><div class="wrap glass hero"><div class="eyebrow">A MESSAGE IN A BOTTLE</div><h2>One Last Little Surprise...</h2><p class="sub">This one is just for you, my princess.</p><div class="bottle">🍾</div><div style="font-size:30px">🌹 ❤️ ✨ 🌹</div><p>A tiny bottle full of wishes, little reminders and all the beautiful things I hope this year brings you.</p><button class="btn secondary" onclick="go(11)">OPEN THE FINAL SURPRISE</button><div class="nav"><button class="btn" onclick="go(9)">← BACK</button></div></div></section>
+<section class="page final" id="p11"><div class="wrap glass hero"><div class="eyebrow" style="color:#f2d69b">MADE ESPECIALLY FOR YOU</div><h1>This Is For You, Princess ❤️</h1><p>A new year, new memories, countless smiles and so many beautiful moments waiting for us.</p><div class="bottle">🍾</div><button class="btn secondary" onclick="finalMagic()">THIS IS FOR YOU, PRINCESS</button><div id="finalMessage" class="hidden"><h2 style="margin-top:25px">My Aafiya,</h2><p>Happy New Year, my princess!
+
+Thank you for being such a special part of my life. I hope this year brings you everything your heart has been wishing for.
+
+I want to see you happy, successful, confident and smiling through every chapter of life.
+
+You are my favourite person, my sweetest blessing and someone I never want to take for granted.
+
+Here's to more laughter, more memories, more adventures and countless beautiful moments.
+
+I hope this year is as wonderful as the happiness you bring into my life.
+
+I LOVE YOU SO MUCH, MERI JAAN.
+
+HAPPY NEW YEAR, AAFIYA! ❤️</p><h2>ONE MORE YEAR OF US. ❤️</h2></div><div class="nav"><button class="btn" onclick="go(10)">← BACK</button><button class="btn secondary" onclick="go(1)">REPLAY FROM THE BEGINNING</button></div></div></section>
+</main>
+<button class="music" onclick="toggleMusic()" id="musicBtn">♫ Show song</button>
+<div id="musicPanel" style="opacity:0;pointer-events:none;position:fixed;right:12px;bottom:62px;z-index:9;width:200px;height:200px;transition:opacity .25s;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px #4b243555;background:#211522;border:1px solid #fff8"><iframe id="youtubePlayer" title="Our New Year song" width="200" height="200" src="" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border:0"></iframe></div>
+<script>
+const sparkle=document.getElementById('sparkles');for(let i=0;i<55;i++){let s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.animationDuration=(2+Math.random()*3)+'s';sparkle.appendChild(s)}
+let current=1, songReady=false, unlocked=false;function go(n){if(n!==1&&!unlocked)return;document.getElementById('p'+current).classList.remove('active');current=n;document.getElementById('p'+current).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+const boxes=[...document.querySelectorAll('.code input')];boxes.forEach((b,i)=>{b.addEventListener('input',()=>{b.value=b.value.replace(/\D/g,'').slice(-1);if(b.value&&boxes[i+1])boxes[i+1].focus()});b.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!b.value&&boxes[i-1])boxes[i-1].focus();if(e.key==='Enter')unlock()})});
+function unlock(){let code=boxes.map(x=>x.value).join('');if(code==='030712'){unlocked=true;songReady=true;go(2);const player=document.getElementById('youtubePlayer');player.src='https://www.youtube.com/embed/xTylJljWiCE?autoplay=1&loop=1&playlist=xTylJljWiCE&playsinline=1&rel=0';document.getElementById('musicPanel').style.opacity='1';document.getElementById('musicPanel').style.pointerEvents='auto';document.getElementById('musicBtn').textContent='♫ Hide player';}else{document.getElementById('codeHint').textContent='Not quite, try again 💗';boxes.forEach(x=>x.value='');boxes[0].focus()}}
+function showPhoto(input){let f=input.files&&input.files[0];if(!f)return;let img=input.parentElement.querySelector('img');img.src=URL.createObjectURL(f);img.style.display='block'}
+function openGift(){document.getElementById('gift').textContent='🎁✨';document.getElementById('giftText').textContent='A little surprise, wrapped with love! 💗';setTimeout(()=>go(8),850)}
+function toggleMusic(){const panel=document.getElementById('musicPanel');const visible=panel.style.opacity==='1';panel.style.opacity=visible?'0':'1';panel.style.pointerEvents=visible?'none':'auto';document.getElementById('musicBtn').textContent=visible?'♫ Show player':'♫ Hide player'}
+function finalMagic(){document.getElementById('finalMessage').classList.remove('hidden');for(let i=0;i<65;i++){let p=document.createElement('div');p.className='petal';p.textContent=['🌹','🌸','❤️','✨'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(3+Math.random()*5)+'s';p.style.fontSize=(14+Math.random()*20)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}}
+const canvas=document.getElementById('scratchCanvas'),ctx=canvas.getContext('2d');let drawing=false, scratched=0;function setupScratch(){let r=canvas.getBoundingClientRect(),d=window.devicePixelRatio||1;canvas.width=r.width*d;canvas.height=r.height*d;ctx.scale(d,d);let g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#b9b9bd');g.addColorStop(.35,'#f5e1a9');g.addColorStop(.7,'#a7a7aa');g.addColorStop(1,'#f8d98b');ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);ctx.fillStyle='#6c5260';ctx.font='bold 14px Arial';ctx.textAlign='center';ctx.fillText('✧ SCRATCH TO REVEAL ✧',r.width/2,r.height/2+5);ctx.globalCompositeOperation='destination-out'}
+function point(e){let r=canvas.getBoundingClientRect(),x=(e.clientX-r.left),y=(e.clientY-r.top);ctx.beginPath();ctx.arc(x,y,23,0,Math.PI*2);ctx.fill();scratched++;if(scratched>35)canvas.style.opacity='0'}
+canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);point(e)});canvas.addEventListener('pointermove',e=>{if(drawing)point(e)});canvas.addEventListener('pointerup',()=>drawing=false);canvas.addEventListener('pointercancel',()=>drawing=false);window.addEventListener('load',()=>setTimeout(setupScratch,100));window.addEventListener('resize',()=>{if(current===9&&canvas.style.opacity!=='0')setupScratch()});
+</script>
+</body>
+</html>
